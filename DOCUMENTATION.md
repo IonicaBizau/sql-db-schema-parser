@@ -7,7 +7,6 @@ SqlDbSchemaParser.parse
 Parses the input into JSON output.
 
 #### Params
-
 - **String** `input`: The input string.
 
 #### Return
@@ -32,7 +31,6 @@ const schema = await SqlDbSchemaParser.fromFile("schema.txt");
 ```
 
 #### Params
-
 - **String** `filePath`: The file path.
 
 #### Return
